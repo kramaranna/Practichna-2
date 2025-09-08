@@ -1,0 +1,15 @@
+#include<iostream>
+#include <cmath>
+using namespace std;
+
+int main()
+{
+    double a, b, c, r, S, p;    //задання змінних
+    cout<<"Введіть a, b, c: ";
+    cin>>a>>b>>c;
+    p=(a+b+c)/2;
+    S=sqrt(p*(p-a)*(p-b)*(p-c));  //пошук площі
+    r=S/p;
+    cout<<"r = "<< r <<endl;
+    return 0;
+}
